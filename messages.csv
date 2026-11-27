@@ -1,0 +1,25 @@
+id,message,label,note
+1,"My fistula arm stopped buzzing since morning, should I wait till Thursday session?",URGENT,Loss of thrill can mean a clot and needs treatment within hours.
+2,Can I eat mango? Its season now and I really want some,ROUTINE,Diet question. Mango is high in potassium so the dietitian should answer at the next visit.
+3,"I have fever and shivering since last night, I have the neck catheter",URGENT,Fever with a catheter can be a bloodstream infection.
+4,"Missed dialysis yesterday because of a family function. Feeling okay. When can I come?",SAME DAY,Missed session with no symptoms. Unit should fit them in today or tomorrow.
+5,"Missed my session on Saturday and now my legs feel very weak and heavy",URGENT,Missed session plus weakness suggests high potassium.
+6,Itching all over body especially at night,ROUTINE,Common on dialysis. Can be looked at with phosphate and adequacy at the next review.
+7,"Amma is breathing fast and cant lie down flat, she is on dialysis Mon Wed Fri",URGENT,Breathlessness lying flat suggests fluid in the lungs. Message is from a family member.
+8,Forgot to take my binder tablets with lunch. Should I take them now?,ROUTINE,Answer is to skip that dose and take the next one with the next meal. No harm expected.
+9,"After going home the needle site started bleeding again, I am pressing for 20 min still not stopping",URGENT,Access bleeding that won't stop with pressure.
+10,Gained 3.5 kg since last session and my ankles are a bit swollen. No breathing problem,SAME DAY,Fluid overload without breathlessness. Unit should advise today and may adjust the session.
+11,Want to go to Tirupati for 10 days next month. Can I get dialysis there?,ROUTINE,Holiday dialysis needs planning but nothing urgent.
+12,feeling bad,SAME DAY,Too little information. Unit should call and ask about breathing chest pain and weakness.
+13,My catheter came out when I was changing my shirt and there is blood,URGENT,Dislodged catheter with bleeding. Press on the site and get emergency help.
+14,"Heart is beating very fast and fluttering since 1 hour, little dizzy",URGENT,Palpitations with dizziness could be a rhythm problem from potassium.
+15,Can I take paracetamol for my knee pain?,ROUTINE,Medicine question with no warning signs. Pharmacist or unit can confirm the dose.
+16,"Diarrhea and vomiting since 2 days, feeling dizzy when standing",SAME DAY,Could change fluid balance and blood pressure. Labelled SAME DAY but would move to URGENT if they faint or can't keep fluids down.
+17,The skin around my catheter is red and a bit sore,SAME DAY,Exit site redness without fever. Needs to be seen today in case of early infection.
+18,What time is my session on Monday? Lost the paper,ROUTINE,Admin question.
+19,"Sudden very bad headache and my vision is blurry, BP machine shows 210/120",URGENT,Very high blood pressure with headache and vision changes.
+20,Getting cramps in my legs every session near the end,ROUTINE,Ongoing problem to discuss with the nurse at the next session. Possible dry weight review.
+21,"Papa is confused today, not recognising us properly. He had dialysis yesterday",URGENT,New confusion in a dialysis patient needs emergency assessment.
+22,Fistula arm looks more swollen than usual and the hand feels cold and numb,URGENT,A cold numb hand can mean the hand isn't getting enough blood (steal). Labelled URGENT because of the numbness.
+23,Can I drink coconut water? Its very hot here,ROUTINE,Diet question. Coconut water is high in potassium and still counts as fluid. Worth answering soon but not urgent.
+24,"Feeling tired all the time these days, no other problem",ROUTINE,Could be anaemia or under-dialysis. Should be checked at the next review with blood results.
